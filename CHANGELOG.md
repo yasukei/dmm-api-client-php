@@ -4,6 +4,8 @@
 
 ## [Unreleased]
 
+## [0.3.0] - 2026-12-01
+
 ### Changed
 
 - `php-http/discovery` は 1.20.0 以上、`psr/http-client` は 1.0.3 以上を必須にした (#57)
@@ -37,6 +39,7 @@
 
 初回リリース。
 
-[Unreleased]: https://github.com/yasukei/dmm-api-client-php/compare/v0.2.0...HEAD
+[Unreleased]: https://github.com/yasukei/dmm-api-client-php/compare/v0.3.0...HEAD
+[0.3.0]: https://github.com/yasukei/dmm-api-client-php/compare/v0.2.0...v0.3.0
 [0.2.0]: https://github.com/yasukei/dmm-api-client-php/compare/v0.1.0...v0.2.0
 [0.1.0]: https://github.com/yasukei/dmm-api-client-php/releases/tag/v0.1.0
